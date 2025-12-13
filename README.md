@@ -55,7 +55,11 @@ pip install pandas numpy xgboost scikit-learn matplotlib seaborn
 python main.py
 ```
 
-MethodologyData Engineering: Calculated Greeks and Moneyness ($S/K$) from raw option chains.Baseline Model: Implemented Black-Scholes with fixed volatility (15%) to generate a theoretical "base price."Error Target: Defined target variable $Y = Price_{Market} - Price_{BS}$.ML Training: Trained an XGBoost Regressor to predict $Y$ using features: Moneyness, Time, Risk-Free Rate.Inference: Final Price = $Price_{BS} + \hat{Y}_{XGBoost}$.
+MethodologyData Engineering: Calculated Greeks and Moneyness ($S/K$) from raw option chains.
+Baseline Model: Implemented Black-Scholes with fixed volatility (15%) to generate a theoretical "base price.
+"Error Target: Defined target variable $Y = Price_{Market} - Price_{BS}$.ML 
+Training: Trained an XGBoost Regressor to predict $Y$ using features: Moneyness, Time, Risk-Free Rate.
+Inference: Final Price = $Price_{BS} + \hat{Y}_{XGBoost}$.
 
 Limitations
 Single-Day Bias: The current dataset relies on a snapshot of market data. Future iterations will include time-series data to capture changing VIX regimes.
