@@ -2,7 +2,6 @@
 
 ![Python](https://img.shields.io/badge/Python-3.10-blue)
 ![XGBoost](https://img.shields.io/badge/Model-XGBoost-orange)
-![Status](https://img.shields.io/badge/Status-Research_Prototype-green)
 
 The **Hybrid Option Pricing Engine** addresses the systemic limitations of the classic Black-Scholes-Merton model, specifically its inability to account for 'Volatility Smile' and variable market conditions
 
