@@ -34,6 +34,7 @@ The hybrid model successfully captured non-linear market behaviors that the stan
 │   └── model.py            # XGBoost training pipeline
 │
 └── analysis.ipynb            # Research & Visualization
+```
 
 The project has demo data of stock 'SPY500' run on 12 December 2025
 
