@@ -19,7 +19,7 @@ def train_model():
         print(f"Loaded {len(df)} rows")
 
     #Defining the features of the model to train on     
-    features = ['S', 'strike' , 'Moneyness', 'T']
+    features = ['S', 'strike' , 'Moneyness', 'T',  'MarketPrice', 'impliedVolatility']
     df['targetError'] = df['lastPrice'] - df['bsPremium']
 
     X = df[features]
